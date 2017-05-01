@@ -2,10 +2,10 @@ Welcome to the express-gateway wiki!
 
 Pipeline resolution based on hostname and path both with wildcard support
 
-####Public Endpoints
+#### Public Endpoints
 host, path, pipeline_name
 
-####Private Endpoints
+#### Private Endpoints
 url, port, path
 
 http server configs
