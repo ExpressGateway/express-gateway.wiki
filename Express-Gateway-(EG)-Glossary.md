@@ -1,6 +1,3 @@
-# Express Gateway (EG) Glossary
-
-
 
 ## API
 
