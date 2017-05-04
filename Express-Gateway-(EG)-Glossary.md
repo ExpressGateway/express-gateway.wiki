@@ -8,6 +8,10 @@ API is application programming Interfaces enable an application to interact with
 
 The user of API. It represents both user and client application.
 
+## API Endpoint
+
+An API endpoint is a external endpoint with a URI that is publicly exposed by EG for external consumption by an API consumer.
+
 
 ## Basic Authentication
 
@@ -21,6 +25,7 @@ The EG Core components:
 - Support for Express Middleware and decoration of Express Middleware
 - CORS
 - Simple Logging
+- TODO
 
 
 ## CORS
@@ -109,19 +114,14 @@ Group of policies in EG such OAuth, Rate Limiter, Logging and etc.
 An extension to Express Gateway. A plugin is used for bundling, delivery and extending the EG in capabilities and features beyond the EG core.
 Plugins can contain:
 - policies
-- conditions
+- conditionals
 - params
 - actions
 
 
 ## Policy
 
-Functions that define the behavior and control of EG such as authentication type, rate limiter and etc. Policies are implemented as Express Middleware and decorated using: conditions, params, and actions to evaluate and execute policies.
-
-
-## Service Endpoint
-
-A service endpoint is the URI of an underlying service that EG proxies TO
+Functions that define the behavior and control of EG such as authentication type, rate limiter and etc. Policies are implemented as Express Middleware and decorated using: conditionals, params, and actions to evaluate and execute policies.
 
 
 ## Processor (deprecated)
@@ -137,13 +137,12 @@ EG facilitate the requests from clients calling an endpoint and forwards the req
 
 ## Service Endpoint
 
-A public endpoint is accessed from the outside internet exposed via EG
+An service endpoint is an internal endpoint with a URI that is made known to EG to forward requests to.
 
 
 ## TLS
 
 EG supports TLS, including SNI (domain-specific TLS certificates)
-.
 
 
 ## URI
