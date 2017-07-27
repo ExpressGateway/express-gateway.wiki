@@ -12,15 +12,15 @@ The timeframes for consideration to implement new features
 | Medium Term | several minor releases out                                 |
 | Long Term   | not until the next major release                           |
 
-# New Features
+## New Features
 
 
-## Backlog (Next Minor)
+### Backlog (Next Minor)
 * Plugin Framework
 * High Availability (through Clustering)
 * Microservice/Service discovery and orchestration
 
-## Short Term (Few Minors Out)
+### Short Term (Few Minors Out)
 * JWT Authentication
 * Datastore - Postgres
 * CLI Interface Enhancements
@@ -32,7 +32,7 @@ The timeframes for consideration to implement new features
 * Request Policy (massage inbound payload)
 * Response Policy (massage outbound payload)
 
-## Medium Term (Several Minors Out)
+### Medium Term (Several Minors Out)
 * Serverless Integration (Lambda)
 * Serverless Integration (OpenWhisk)
 * Express Middleware to EG Policy transformer/converter
@@ -43,7 +43,7 @@ The timeframes for consideration to implement new features
 * Logging - statsd Policy
 * Logging - syslog Policy
 
-## Long Term (Next Major)
+### Long Term (Next Major)
 * OpenID 1.0 Policy
 * LDAP Policy
 * Caching Policy
@@ -52,12 +52,12 @@ The timeframes for consideration to implement new features
 * HMAC Policy
 
 
-# Completed Features
+## Completed Features
 
-## v1.1.0
+### v1.1.0
 * Proxy Load Balancing with Round Robin
 
-## v1.0.0 (MVP + Phase 1)
+### v1.0.0 (MVP + Phase 1)
 * EG Foundational Core
 * API Endpoints
 * Service Endpoints
