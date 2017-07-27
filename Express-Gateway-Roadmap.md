@@ -2,6 +2,10 @@ The Express Gateway roadmap consists of two parts:
 1. this wiki document that captures all features at the epic level
 2. the [Waffle.io task board](https://waffle.io/ExpressGateway/express-gateway) that the Express Gateway contributors use to prioritize feature for the next release
 
+## Release Cycle
+The Express Gateway maintainer team runs 2-week sprints and at the end aims to have a minor release out.
+Major releases are planned roughly every 6 months.
+
 ## Timeframes
 The timeframes for consideration to implement new features
 
