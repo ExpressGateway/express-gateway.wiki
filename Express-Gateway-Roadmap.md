@@ -17,8 +17,18 @@ The timeframes for consideration to implement new features
 
 ### Backlog (Next Minor)
 * Plugin Framework
-* High Availability (through Clustering)
+ - revise spec
+ - refactor OAuth 2.0 policy out of core
+ - create new plugin walkthrough example
+ - story prefix "Plugin Framework:"
+* High Availability through Clustering
+ - create spec
+ - spike
+ - story prefix "Clustering:"
 * Microservice/Service discovery and orchestration
+ - create spec
+ - spike
+ - story prefix "Service Discovery:"
 
 ### Short Term (Few Minors Out)
 * JWT Authentication
