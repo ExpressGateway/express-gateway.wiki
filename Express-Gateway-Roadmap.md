@@ -15,7 +15,7 @@ The timeframes for consideration to implement new features
 ## New Features
 
 
-### Backlog (Next Minor)
+### Backlog (Next Couple of Minors)
 * Plugin Framework
   - revise spec
   - refactor OAuth 2.0 policy out of core
