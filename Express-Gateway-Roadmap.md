@@ -21,14 +21,14 @@ The timeframes for consideration to implement new features
   - refactor OAuth 2.0 policy out of core
   - create new plugin walkthrough example
   - story prefix "Plugin Framework:" in Waffle.io task board
-* High Availability through Clustering
-  - create spec
-  - spike
-  - story prefix "Clustering:" in Waffle.io task board
 * Microservice/Service discovery and orchestration
   - create spec
   - spike
   - story prefix "Service Discovery:" in Waffle.io task board
+* High Availability through Clustering
+  - create spec
+  - spike
+  - story prefix "Clustering:" in Waffle.io task board
 
 ### Short Term (Few Minors Out)
 * JWT Authentication
@@ -54,6 +54,7 @@ The timeframes for consideration to implement new features
 * Logging - syslog Policy
 
 ### Long Term (Next Major)
+* GraphQL
 * OpenID 1.0 Policy
 * LDAP Policy
 * Caching Policy
