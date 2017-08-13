@@ -36,7 +36,7 @@ The timeframes for consideration to implement new features
 * CLI Interface Enhancements
 * API (group of API endpoints)
 * Microservice (group of service endpoints)
-* Swagger Support - ingest an Swagger Spec and config system with API endpoints
+* OpenAPI Support - ingest an OpenAPI Spec and config system with API endpoints
 * Advanced Logging format
 * (TBD from perf testing)
 * Request Policy (massage inbound payload)
