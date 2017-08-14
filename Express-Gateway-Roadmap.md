@@ -48,8 +48,8 @@ The timeframes for consideration to implement new features
 * Express Middleware to EG Policy transformer/converter
 * Quota Policy
 * OAuth2 Introspection (Resource server only)
-* RBACL
-* Bot Detection Policy
+* RBACL Plugin
+* Bot Detection Plugin
 * Logging - statsd Policy
 * Logging - syslog Policy
 
