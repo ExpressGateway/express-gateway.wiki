@@ -1,1 +1,0 @@
-[![Feature Requests](http://feathub.com/ExpressGateway/express-gateway?format=svg)](http://feathub.com/ExpressGateway/express-gateway)
