@@ -41,6 +41,7 @@ The timeframes for consideration to implement new features
 * (TBD from perf testing)
 * soap2json Policy (outbound)
 * json2soap Policy (inbound)
+* Websocket support
 
 ### Medium Term (Several Minors Out)
 * Serverless Integration (Lambda)
