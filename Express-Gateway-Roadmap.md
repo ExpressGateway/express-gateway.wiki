@@ -39,8 +39,8 @@ The timeframes for consideration to implement new features
 * OpenAPI Support - ingest an OpenAPI Spec and config system with API endpoints
 * Advanced Logging format
 * (TBD from perf testing)
-* Request Policy (massage inbound payload)
-* Response Policy (massage outbound payload)
+* soap2json Policy (outbound)
+* json2soap Policy (inbound)
 
 ### Medium Term (Several Minors Out)
 * Serverless Integration (Lambda)
