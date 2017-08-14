@@ -49,7 +49,7 @@ The timeframes for consideration to implement new features
 * Quota Policy
 * OAuth2 Introspection (Resource server only)
 * RBACL Plugin
-* Bot Detection Plugin
+* Bot Detection Policy
 * Logging - statsd Policy
 * Logging - syslog Policy
 
