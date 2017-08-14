@@ -1,6 +1,7 @@
-The Express Gateway roadmap consists of two parts:
-1. this wiki documentcaptures all features being considered at the epic level
-2. the [Waffle.io task board](https://waffle.io/ExpressGateway/express-gateway) that the Express Gateway contributors use to prioritize feature for the next release
+The Express Gateway roadmap consists of three parts:
+1. features request and feedback in [Express Gateway Feathub](http://feathub.com/ExpressGateway/express-gateway)
+2. this wiki document that captures all features under considered at the epic level
+3. the [Waffle.io task board](https://waffle.io/ExpressGateway/express-gateway) that the Express Gateway contributors use to prioritize feature for the next release
 
 ## Timeframes
 The timeframes for consideration to implement new features
