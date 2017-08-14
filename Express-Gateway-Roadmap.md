@@ -47,6 +47,7 @@ The timeframes for consideration to implement new features
 * Serverless Integration (Lambda)
 * Serverless Integration (OpenWhisk)
 * Express Middleware to EG Policy transformer/converter
+* Caching Policy
 * Quota Policy
 * OAuth2 Introspection (Resource server only)
 * RBACL Plugin
@@ -57,7 +58,6 @@ The timeframes for consideration to implement new features
 ### Long Term (Next Major)
 * GraphQL
 * OpenID 1.0 Policy
-* Caching Policy
 * SAML Policy (see Auth Integration)
 * LDAP Policy (see Auth Integration)
 * HMAC Policy
