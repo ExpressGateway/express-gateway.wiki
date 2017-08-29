@@ -19,8 +19,8 @@ The timeframes for consideration to implement new features
 ### Backlog (Next Couple of Minors)
 * Plugin Framework
   - revise spec
-  - refactor OAuth 2.0 policy out of core
   - create new plugin walkthrough example
+  - utilize re-write use case as plugin example
   - story prefix "Plugin Framework:" in Waffle.io task board
 * Microservice/Service discovery and orchestration
   - create spec
@@ -30,21 +30,25 @@ The timeframes for consideration to implement new features
   - create spec
   - spike
   - story prefix "Clustering:" in Waffle.io task board
+* Admin API extension
+  - spike on YAML manipulation while preserving order, formatting and comments
+  - extend Admin API to allow configuration of EG through REST
 
 ### Short Term (Few Minors Out)
 * JWT Authentication
-* Datastore - Postgres
+* OpenAPI Support - ingest an OpenAPI Spec and config system with API endpoints
+* Refactor OAuth2 out as plugin
+* Advanced Logging format
 * CLI Interface Enhancements
 * API (group of API endpoints)
 * Microservice (group of service endpoints)
-* OpenAPI Support - ingest an OpenAPI Spec and config system with API endpoints
-* Advanced Logging format
 * (TBD from perf testing)
 * soap2json Policy (outbound)
 * json2soap Policy (inbound)
 * Websocket support
 
 ### Medium Term (Several Minors Out)
+* Datastore - Postgres
 * Serverless Integration (Lambda)
 * Serverless Integration (OpenWhisk)
 * Express Middleware to EG Policy transformer/converter
