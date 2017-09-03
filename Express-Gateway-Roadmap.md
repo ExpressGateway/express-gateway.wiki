@@ -33,6 +33,7 @@ The timeframes for consideration to implement new features
 * Admin API extension
   - spike on YAML manipulation while preserving order, formatting and comments
   - extend Admin API to allow configuration of EG through REST
+  - story prefix "Admin:" in Waffle.io task board
 
 ### Short Term (Few Minors Out)
 * JWT Authentication
