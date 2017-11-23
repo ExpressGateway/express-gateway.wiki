@@ -22,11 +22,23 @@ The timeframes for consideration to implement new features
   - add JWT token type to existing auth mechanisms like OAuth2 as provider
   - add 3rd party introspection mechanism for authoritative source as delegate
   - story prefix: "JWT Plugin:" in Waffle.io task board
-* Plugin Framework
+* Plugin Framework - Iteration 2
   - [spec](https://docs.google.com/document/d/1jSDul2n_xbeKNtnek69M79-geur6aTWShAcBZ9evD0E/edit)
-  - create new plugin walkthrough example
-  - utilize [re-write](https://docs.google.com/document/d/16V-5GqZ9J13u0k09SOjZKVa9vXPjI1ObhnLxRVrKV0k/edit) use case as plugin example
-  - story prefix "Plugin Framework:" in Waffle.io task boar
+  - [development plan](https://docs.google.com/document/d/1nVQIL4A_oJ1wy1XdXBSX7uX27A5tDD62n_4GvpuWCk8/edit)
+  - new credential types
+  - new services
+  - new models
+  - CLI (additional Yeoman generators)
+  - decouple CLI from config files (use Admin API only)
+  - story prefix "Plugin Framework:" in Waffle.io task board
+* Environment Variable Support
+  - create specc
+  - allow variables within config files
+  - story prefix "Env var support in config files" in Waffle.io task board
+* Schema Validation extended to CLI
+  - enhanced prompting
+  - validation of options and parameters
+  - story prefix "JSON Scheme Validation:" in Waffle.io task board
 * Microservice/Service discovery and orchestration
   - [spec](https://docs.google.com/document/d/1wkpcVGAnI2rQzetMJ6QVHUrE9TBXf0YvxqYAWUsCerY/edit)
   - spike
