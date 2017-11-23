@@ -17,20 +17,16 @@ The timeframes for consideration to implement new features
 
 
 ### Backlog (Next Few Minors)
-* Plugin Framework
-  - [spec](https://docs.google.com/document/d/1jSDul2n_xbeKNtnek69M79-geur6aTWShAcBZ9evD0E/edit)
-  - create new plugin walkthrough example
-  - utilize [re-write](https://docs.google.com/document/d/16V-5GqZ9J13u0k09SOjZKVa9vXPjI1ObhnLxRVrKV0k/edit) use case as plugin example
-  - story prefix "Plugin Framework:" in Waffle.io task board
-* Admin API extension
-  - spike on YAML manipulation while preserving order, formatting and comments
-  - extend Admin API to allow configuration of EG through REST
-  - story prefix "Admin:" in Waffle.io task board
 * JWT Authentication
   - create spec: passport-jwt or equivalent middleware module to start with
   - add JWT token type to existing auth mechanisms like OAuth2 as provider
   - add 3rd party introspection mechanism for authoritative source as delegate
   - story prefix: "JWT Plugin:" in Waffle.io task board
+* Plugin Framework
+  - [spec](https://docs.google.com/document/d/1jSDul2n_xbeKNtnek69M79-geur6aTWShAcBZ9evD0E/edit)
+  - create new plugin walkthrough example
+  - utilize [re-write](https://docs.google.com/document/d/16V-5GqZ9J13u0k09SOjZKVa9vXPjI1ObhnLxRVrKV0k/edit) use case as plugin example
+  - story prefix "Plugin Framework:" in Waffle.io task boar
 * Microservice/Service discovery and orchestration
   - [spec](https://docs.google.com/document/d/1wkpcVGAnI2rQzetMJ6QVHUrE9TBXf0YvxqYAWUsCerY/edit)
   - spike
@@ -44,6 +40,7 @@ The timeframes for consideration to implement new features
 * Core: Response object interceptor
 * OpenAPI Support - ingest an OpenAPI Spec and config system with API endpoints
 * Refactor OAuth2 out as plugin
+* Refactor JWT out as a plugin
 * Advanced Logging format
 * CLI Interface Enhancements
 * API (group of API endpoints)
@@ -75,6 +72,24 @@ The timeframes for consideration to implement new features
 
 
 ## Completed Features
+
+### v1.4.0
+* Migration capabilities
+* Added schema definition to Typescript definition file
+* Redis sentinel support and ioredis driver replacement
+* Authenticated, Anonymous and passthrough flags
+* Header policy
+* Terminate policy
+* Enhanced proxy policy for more options
+
+### v1.3.0
+* Admin API: configure pipelines, endpoints and policies
+* Typescript definition file for plugins
+* Schema validator for polices, plugins, options
+
+### v1.2.0
+* Plugin Framework Iteration 1: policies,conditions, routes, event handlers
+* CLI extension to install and configure plugins
 
 ### v1.1.0
 * Proxy Load Balancing with Round Robin
