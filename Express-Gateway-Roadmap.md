@@ -17,11 +17,14 @@ The timeframes for consideration to implement new features
 
 
 ### Backlog (Next Few Minors)
-* JWT Authentication
-  - create spec: passport-jwt or equivalent middleware module to start with
-  - add JWT token type to existing auth mechanisms like OAuth2 as provider
-  - add 3rd party introspection mechanism for authoritative source as delegate
-  - story prefix: "JWT Plugin:" in Waffle.io task board
+* Schema Validation extended to CLI
+  - enhanced prompting
+  - validation of options and parameters
+  - story prefix "JSON Scheme Validation:" in Waffle.io task board
+* Environment Variable Support
+  - create specc
+  - allow variables within config files
+  - story prefix "Env var support in config files" in Waffle.io task board
 * Plugin Framework - Iteration 2
   - [spec](https://docs.google.com/document/d/1jSDul2n_xbeKNtnek69M79-geur6aTWShAcBZ9evD0E/edit)
   - [development plan](https://docs.google.com/document/d/1nVQIL4A_oJ1wy1XdXBSX7uX27A5tDD62n_4GvpuWCk8/edit)
@@ -31,14 +34,6 @@ The timeframes for consideration to implement new features
   - CLI (additional Yeoman generators)
   - decouple CLI from config files (use Admin API only)
   - story prefix "Plugin Framework:" in Waffle.io task board
-* Environment Variable Support
-  - create specc
-  - allow variables within config files
-  - story prefix "Env var support in config files" in Waffle.io task board
-* Schema Validation extended to CLI
-  - enhanced prompting
-  - validation of options and parameters
-  - story prefix "JSON Scheme Validation:" in Waffle.io task board
 * Microservice/Service discovery and orchestration
   - [spec](https://docs.google.com/document/d/1wkpcVGAnI2rQzetMJ6QVHUrE9TBXf0YvxqYAWUsCerY/edit)
   - spike
@@ -84,6 +79,10 @@ The timeframes for consideration to implement new features
 
 
 ## Completed Features
+
+### v1.5.0
+* JWT 3rd party verification
+* JWT System of Record issuer
 
 ### v1.4.0
 * Migration capabilities
