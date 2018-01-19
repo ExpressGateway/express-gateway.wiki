@@ -17,10 +17,6 @@ The timeframes for consideration to implement new features
 
 
 ### Backlog (Next Few Minors)
-* Schema Validation extended to CLI
-  - enhanced prompting
-  - validation of options and parameters
-  - story prefix "JSON Scheme Validation:" in Waffle.io task board
 * Environment Variable Support
   - create specc
   - allow variables within config files
@@ -79,6 +75,12 @@ The timeframes for consideration to implement new features
 
 
 ## Completed Features
+
+### v1.6.0
+* Schema Validation extended to CLI
+  - enhanced prompting
+  - validation of options and parameters
+  - story prefix "JSON Scheme Validation:" in Waffle.io task board
 
 ### v1.5.0
 * JWT 3rd party verification
