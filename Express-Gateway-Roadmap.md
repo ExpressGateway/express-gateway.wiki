@@ -17,10 +17,16 @@ The timeframes for consideration to implement new features
 
 
 ### Backlog (Next Few Minors)
-* Environment Variable Support
-  - create specc
-  - allow variables within config files
-  - story prefix "Env var support in config files" in Waffle.io task board
+* OpenAPI Support
+  - ingest OpenAPI spec and scaffold EG configuration
+  - federate OpenAPI over EG instances
+  - create spec
+  - spike
+  - story prefix "OpenAPI:" in Waffle.io task board
+* OpenID 1.0 Policy
+  - create spec
+  - spike
+  - story prefix "OpenID:" in Waffle.io task board
 * Plugin Framework - Iteration 2
   - [spec](https://docs.google.com/document/d/1jSDul2n_xbeKNtnek69M79-geur6aTWShAcBZ9evD0E/edit)
   - [development plan](https://docs.google.com/document/d/1nVQIL4A_oJ1wy1XdXBSX7uX27A5tDD62n_4GvpuWCk8/edit)
@@ -75,6 +81,11 @@ The timeframes for consideration to implement new features
 
 
 ## Completed Features
+
+### v1.7.0 
+* Environment Variable Support
+  - allow variables within config files
+  - follows Docker conventions
 
 ### v1.6.0
 * Schema Validation extended to CLI
