@@ -47,7 +47,6 @@ The timeframes for consideration to implement new features
 
 ### Short Term (Several Minors Out)
 * Core: Response object interceptor
-* OpenAPI Support - ingest an OpenAPI Spec and config system with API endpoints
 * Refactor OAuth2 out as plugin
 * Refactor JWT out as a plugin
 * Advanced Logging format
@@ -74,7 +73,6 @@ The timeframes for consideration to implement new features
 
 ### Long Term (Next Major)
 * GraphQL
-* OpenID 1.0 Policy
 * SAML Policy (see Auth Integration)
 * LDAP Policy (see Auth Integration)
 * HMAC Policy
