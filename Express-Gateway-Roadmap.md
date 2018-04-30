@@ -80,6 +80,10 @@ The timeframes for consideration to implement new features
 
 ## Completed Features
 
+### v1.8.0
+* TLS Authenticated Condition
+  - allows client validation through certificate
+
 ### v1.7.0 
 * Environment Variable Support
   - allow variables within config files
