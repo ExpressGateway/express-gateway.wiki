@@ -1,5 +1,5 @@
-* Getting started
-* Documentation
-* Resources
-* Blog
-* Support
+* [Getting started](https://www.express-gateway.io/getting-started/)
+* [Documentation](https://www.express-gateway.io/docs/)
+* [Resources](https://www.express-gateway.io/resources/)
+* [Blog](https://www.express-gateway.io/blog/)
+* [Support](mailto:info@express-gateway.io)
