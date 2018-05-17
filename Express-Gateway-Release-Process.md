@@ -13,3 +13,4 @@ The new release will trigger another automatism, this time managed by our Zapier
 
 1. Take the release notes and send them to our mailing list — discuss at express minus gateway dot io.
 2. Take the release notes and send them to Gitter as a message.
+3. Inform our lovely and huge marketing team (just 1 person so far) of the new version, so they can react accordingly.
