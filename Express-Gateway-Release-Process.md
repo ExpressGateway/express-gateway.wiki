@@ -14,3 +14,7 @@ The new release will trigger another automatism, this time managed by our Zapier
 1. Take the release notes and send them to our mailing list — discuss at express minus gateway dot io.
 2. Take the release notes and send them to Gitter as a message.
 3. Inform our lovely and huge marketing team (just 1 person so far) of the new version, so they can react accordingly.
+
+### Wait!
+
+Unfortunately there's one manual process I haven't been able to automate yet. You need to go in our [website repository](https://github.com/expressgateway/express-gateway.io) and put the current version [here](https://github.com/ExpressGateway/express-gateway.io/blob/dev/_includes/tocmenu.html#L14) and [here](https://github.com/ExpressGateway/express-gateway.io/blob/dev/_layouts/home.html#L27). I know this is lame, but I haven't been able to come up with a better idea yet. Maybe an API Call to Github releases?
