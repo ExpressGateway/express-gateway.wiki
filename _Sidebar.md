@@ -2,4 +2,4 @@
 * [Documentation](https://www.express-gateway.io/docs/)
 * [Resources](https://www.express-gateway.io/resources/)
 * [Blog](https://www.express-gateway.io/blog/)
-* [Support](mailto:info@express-gateway.io)
+* [Support](https://www.lunchbadger.com/express-api-gateway-enterprise-support/?utm_source=Github%20Sidebar&utm_medium=Navigation%20Bar&utm_campaign=EG%20Crossover%20Campaign&utm_content=EG%20Website)
