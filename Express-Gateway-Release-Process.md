@@ -18,3 +18,7 @@ The new release will trigger another automatism, this time managed by our Zapier
 ### Wait!
 
 Unfortunately there's one manual process I haven't been able to automate yet. You need to go in our [website repository](https://github.com/expressgateway/express-gateway.io) and put the current version [here](https://github.com/ExpressGateway/express-gateway.io/blob/dev/_includes/tocmenu.html#L14) and [here](https://github.com/ExpressGateway/express-gateway.io/blob/dev/_layouts/home.html#L27). I know this is lame, but I haven't been able to come up with a better idea yet. Maybe an API Call to Github releases?
+
+#### Hold on!
+
+While it's not mandatory, when there's a `minor|major` release, we try to update all the possible dependencies. If you're releasing Express Gateway, consider doing it.
