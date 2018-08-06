@@ -22,3 +22,7 @@ Unfortunately there's one manual process I haven't been able to automate yet. Yo
 #### Hold on!
 
 While it's not mandatory, when there's a `minor|major` release, we try to update all the possible dependencies. If you're releasing Express Gateway, consider doing it.
+
+### Release a development image on Docker
+
+Docker Cloud account for Express Gateway has been configured so that if your branch name ends with `-d` — the Cloud service will build an image for such branch. You can find the entire list on the [Tags Page](https://cloud.docker.com/swarm/expressgateway/repository/docker/expressgateway/express-gateway/tags). When you're done with the image it would be polite to remove that, although nobody is going to kill you for that
