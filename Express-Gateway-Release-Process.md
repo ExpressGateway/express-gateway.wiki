@@ -13,9 +13,11 @@ Once that is done, CircleCI will detect the new tag and, once tests are passing 
 
 In case you want to know more technical detail, feel free to check our [CircleCI configuration file](https://github.com/ExpressGateway/express-gateway/blob/master/.circleci/config.yml)
 
+---
+
 Once that's done, make sure to create a new Release on Github, writing a meaningful Changelog.
 
-The new release will trigger another automatism, this time managed by our Zapier account, that will
+The new release will trigger another automatism, this time managed by our Zapier account, that will:
 
 1. Take the release notes and send them to our mailing list — discuss at express minus gateway dot io.
 2. Take the release notes and send them to Gitter as a message.
