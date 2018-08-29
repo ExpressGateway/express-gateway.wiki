@@ -5,7 +5,10 @@ In order to trigger it, just publish a tag to Github (you can generate it by sim
 Once that is done, CircleCI will detect the new tag and, once tests are passing for all the jobs, it will:
 
 1. Publish the new package to NPM
-2. Build all the Docker Images and push them to DockerHub.
+2. Build our Docker Image and push it to DockerHub with `latest` and `vx.y.z` tag
+3. Update the [docker-express-gateway](https://github.com/expressGateway/docker-express-gateway) repository with the new tag and generate the new HelmFile definition
+4. Fork the official Helm Chart repository, update the EG's definition file with the latest tag, push the changes back and open a pull request to the original repo
+5. Fork the official Docker Images repository, update the EG's definition file with the latest commit SHA, push the changes back and open a pull request to the original repo 
 
 Once that's done, make sure to create a new Release on Github, publishing a meaningful Changelog.
 
