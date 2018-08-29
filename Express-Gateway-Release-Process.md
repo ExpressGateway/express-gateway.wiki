@@ -8,9 +8,12 @@ Once that is done, CircleCI will detect the new tag and, once tests are passing 
 2. Build a Docker Image locally and push it to [DockerHub](https://hub.docker.com/r/expressgateway/express-gateway/tags/) with `latest` and `vx.y.z` tag
 3. Locally clone the [docker-express-gateway](https://github.com/expressGateway/docker-express-gateway) repository so it can update its Dockerfile with the latest version as well as generating a new Helm definition file for the new version.
 4. Fork the [official Helm Chart](http://github.com/helm/charts/pull/7416) repository, update the [EG's definition file]() with the latest tag, push the changes back and [open a pull request](http://github.com/helm/charts/pull/7416) to the original repo
-5. Fork the official Docker Images repository, update the EG's definition file with the latest commit SHA, push the changes back and open a pull request to the original repo 
+5. Fork the official Docker Images repository, update the EG's definition file with the latest commit SHA, push the changes back and open a pull request to the original repo.
+6. Disabled for now — Create a new Amazon Managed Image using [packer](https://packer.io)
 
-Once that's done, make sure to create a new Release on Github, publishing a meaningful Changelog.
+In case you want to know more technical detail, feel free to check our [CircleCI configuration file](https://github.com/ExpressGateway/express-gateway/blob/master/.circleci/config.yml)
+
+Once that's done, make sure to create a new Release on Github, writing a meaningful Changelog.
 
 The new release will trigger another automatism, this time managed by our Zapier account, that will
 
