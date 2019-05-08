@@ -1,4 +1,4 @@
-Express Gateway's Release Process is almost completely automated. An important objective that we always strive for is: Express Gateway should be releasable with a single command. This is **compulsory**
+Express Gateway's Release Process is almost completely automated. An important objective that we always strive for is: Express Gateway should be releasable with a single command. This is **compulsory**. To be honest, we haven't been able to reach this stage yet, but hopefully we will.
 
 In order to trigger it, just publish a tag to Github (you can generate it by simply doing `npm version (major|minor|patch)` and then `git push --follow-tags`.
 
@@ -6,7 +6,7 @@ Once that is done, CircleCI will detect the new tag and, once tests are passing 
 
 1. Publish the new package to NPM
 2. Build a Docker Image locally and push it to [DockerHub](https://hub.docker.com/r/expressgateway/express-gateway/tags/) with `latest` and `vx.y.z` tag
-3. Locally clone the [docker-express-gateway](https://github.com/expressGateway/docker-express-gateway) repository so it can update its Dockerfile with the latest version as well as generating a new Helm definition file for the new version.
+3. Locally clone the [docker-express-gateway](https://github.com/expressGateway/docker-express-gateway) repository so it can update its Dockerfile with the latest version as well as generating a new Helm definition file for the new version. This, right now, requires a manual bump to a specific env variable in the `.circleci/config.yml` file
 4. Fork the [official Helm Chart](http://github.com/helm/charts/pull/7416) repository, update the [EG's definition file]() with the latest tag, push the changes back and [open a pull request](http://github.com/helm/charts/pull/7416) to the original repo
 5. Fork the official Docker Images repository, update the EG's definition file with the latest commit SHA, push the changes back and open a pull request to the original repo.
 
@@ -20,7 +20,6 @@ The new release will trigger another automatism, this time managed by our Zapier
 
 1. Take the release notes and send them to our mailing list — discuss at express minus gateway dot io.
 2. Take the release notes and send them to Gitter as a message.
-3. Inform our lovely and huge marketing team (just 1 person so far) of the new version, so they can react accordingly.
 
 ### Wait!
 
